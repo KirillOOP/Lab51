@@ -1,15 +1,19 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        // реалізація 4 завд.
+        Person[] people = new Person[4];
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        // заповненя масиву
+        people[0] = new Person("Шевченко", "Тарас", 47);
+        people[1] = new Student("Іванов", "Іван", 19, "КН-21", 12345);
+        people[2] = new Lecturer("Петров", "Петро", 40, "Комп'ютерних Наук", 15000.50);
+        people[3] = new Student("Сидорова", "Анна", 20, "КН-22", 67890);
+
+        // завд. 5 цикл та виведення інформації
+        System.out.println("--- Інформація про людей ---");
+
+        for (Person p : people) {
+            System.out.println(p.printInfo());
         }
     }
 }
